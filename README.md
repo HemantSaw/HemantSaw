@@ -18,7 +18,7 @@
 📌 Currently:
 - Building advanced AI agent systems & workflow execution platforms
 - Exploring scalable system design and distributed architectures
-- Preparing for top product-based companies like :contentReference[oaicite:1]{index=1}, :contentReference[oaicite:2]{index=2}, :contentReference[oaicite:3]{index=3}, and :contentReference[oaicite:4]{index=4}
+- Preparing for top product-based companies like :Google, Amazon, Amex, Uber, Atlassian etc.
 
 ⚡ Strong interest in:
 - System Design
